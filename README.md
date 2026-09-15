@@ -93,6 +93,7 @@ unit's next scheduled re-handshake.
 | **Know which file or setting to edit** | **[`CONFIGURATION.md`](CONFIGURATION.md)** — organised by what you want to change, with every default read out of the source |
 | Rebuild it quickly, having done it before | `START_HERE.md` |
 | Judge how far the procedure is verified | `REPLICATION_AUDIT.md` — an honest account of what has and has not been observed end to end |
+| Know exactly how a unit finds the server | `DISCOVERY.md` — when mDNS and the UDP probe fire, packet formats, broadcast addressing, cache rules, and which networks defeat which method |
 
 ---
 
