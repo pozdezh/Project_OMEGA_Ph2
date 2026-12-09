@@ -141,3 +141,7 @@ which is what `START_HERE.md` walks through.
 MIT, with one exception: the air-quality-unit enclosure derives from a
 third-party design by AlfaChris, included with that author's explicit
 permission and **not** covered by the MIT licence. See `LICENSE`.
+
+## Author
+
+Constantin Shoot Vayevoda - [CV and engineering portfolio](https://github.com/pozdezh/cv) · [One-page CV (PDF)](https://pozdezh.github.io/cv/Constantin_Shoot_Vayevoda_CV.pdf)
